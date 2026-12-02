@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2e6fb8"/>
+    <stop offset="0.45" stop-color="#5f9fd4"/>
+    <stop offset="0.75" stop-color="#a8cfe8"/>
+    <stop offset="1" stop-color="#e8ddc0"/>
+  </linearGradient>
+  <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#fff7d8"/>
+    <stop offset="0.35" stop-color="#ffedb5" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#ffedb5" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="dduneFar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#e3c188"/>
+    <stop offset="1" stop-color="#cfa96e"/>
+  </linearGradient>
+  <linearGradient id="dduneMid" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#d4b078"/>
+    <stop offset="1" stop-color="#b8935a"/>
+  </linearGradient>
+  <linearGradient id="dduneNear" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#c2a065"/>
+    <stop offset="1" stop-color="#a5814a"/>
+  </linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7fb8d9"/>
+    <stop offset="1" stop-color="#3e7fa8"/>
+  </linearGradient>
+</defs>
+
+<!--SKY--><rect width="1080" height="1920" fill="url(#dsky)"/>
+
+<!-- شمس -->
+<circle cx="830" cy="260" r="300" fill="url(#sun)"/>
+<circle cx="830" cy="260" r="78" fill="#fff6d5"/>
+
+<!-- سحب خفيفة -->
+<g fill="#ffffff" opacity="0.75">
+  <ellipse cx="220" cy="240" rx="90" ry="26"/>
+  <ellipse cx="290" cy="225" rx="70" ry="22"/>
+  <ellipse cx="640" cy="420" rx="80" ry="22"/>
+  <ellipse cx="710" cy="408" rx="60" ry="18"/>
+</g>
+
+<!--/SKY--><!-- كثبان بعيدة -->
+<path d="M0 1050 Q 220 970 460 1030 T 1080 1010 L1080 1920 L0 1920 Z" fill="url(#dduneFar)"/>
+<!-- كثبان متوسطة -->
+<path d="M0 1230 Q 280 1140 560 1210 T 1080 1170 L1080 1920 L0 1920 Z" fill="url(#dduneMid)"/>
+
+<!-- واحة: ماء -->
+<ellipse cx="540" cy="1390" rx="330" ry="72" fill="url(#water)"/>
+<ellipse cx="540" cy="1390" rx="330" ry="72" fill="none" stroke="#e8ddc0" stroke-width="6" opacity="0.5"/>
+<path d="M280 1380 q80 14 160 2 M420 1404 q90 12 180 0 M620 1376 q70 10 140 0" stroke="#cfe8f4" stroke-width="4" fill="none" opacity="0.7"/>
+
+<!-- نخيل الواحة -->
+<g>
+  <g class="tree" data-pivot="292,1380">
+  <path d="M292 1380 q10 -120 -14 -210 l16 -4 q28 92 18 216 Z" fill="#6b4f33"/>
+  <g fill="#2e6b3f">
+    <path d="M294 1166 q-56 -34 -96 -28 q30 40 96 40 Z"/>
+    <path d="M300 1160 q-14 -60 -52 -84 q6 50 44 94 Z"/>
+    <path d="M306 1160 q12 -62 48 -88 q0 54 -38 98 Z"/>
+    <path d="M310 1164 q52 -38 94 -32 q-28 42 -94 44 Z"/>
+    <path d="M302 1162 q-40 -50 -84 -54 q16 46 78 62 Z"/>
+    <path d="M308 1162 q36 -50 80 -56 q-14 48 -74 64 Z"/>
+  </g>
+  <circle cx="296" cy="1170" r="9" fill="#5a4128"/>
+  </g><g class="tree" data-pivot="776,1392">
+  <path d="M776 1392 q-8 -100 12 -176 l-14 -4 q-24 80 -16 184 Z" fill="#6b4f33"/>
+  <g fill="#357748">
+    <path d="M782 1212 q50 -30 86 -24 q-26 36 -86 36 Z"/>
+    <path d="M776 1206 q12 -52 46 -74 q-4 44 -38 82 Z"/>
+    <path d="M770 1206 q-10 -54 -42 -76 q-2 46 34 84 Z"/>
+    <path d="M766 1210 q-46 -32 -82 -26 q24 38 82 38 Z"/>
+  </g>
+  <circle cx="778" cy="1216" r="8" fill="#5a4128"/>
+  </g><g class="tree" data-pivot="640,1400">
+  <path d="M640 1400 q4 -64 -6 -110 l10 -2 q14 48 8 114 Z" fill="#75553a"/>
+  <g fill="#3f8453">
+    <path d="M644 1288 q-34 -20 -58 -16 q18 26 58 26 Z"/>
+    <path d="M648 1284 q8 -34 28 -48 q0 30 -24 54 Z"/>
+    <path d="M650 1288 q30 -20 54 -16 q-16 26 -54 26 Z"/>
+  </g>
+</g></g>
+
+<!-- كثبان قريبة -->
+<path d="M0 1560 Q 340 1460 680 1540 T 1080 1500 L1080 1920 L0 1920 Z" fill="url(#dduneNear)"/>
+</svg>

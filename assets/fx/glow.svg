@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <radialGradient id="glowc" cx="0.5" cy="0.45" r="0.7">
+    <stop offset="0" stop-color="#fff4d6" stop-opacity="0.28"/>
+    <stop offset="0.6" stop-color="#fff4d6" stop-opacity="0.08"/>
+    <stop offset="1" stop-color="#fff4d6" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#glowc)"/>
+</svg>

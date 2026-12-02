@@ -1,0 +1,75 @@
+{
+  "name": "مشروع الواجهة التجريبي",
+  "style": "cinematic",
+  "aspect": "9:16",
+  "fps": 30,
+  "faceless": false,
+  "voice": {
+    "engine": "edge",
+    "voice": "ar-EG-SalmaNeural",
+    "language": "ar",
+    "speed": 1.0,
+    "pitch": 1.0,
+    "pause_after": 0.3
+  },
+  "caption": {
+    "font": "Cairo",
+    "size": 64,
+    "color": "#FFFFFF",
+    "highlight": "#FFD666",
+    "position": "bottom",
+    "karaoke": true,
+    "enabled": true
+  },
+  "music": "",
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "كان ياما كان، حمار صغير ماشي في الصحرا.",
+      "background": "oasis_day",
+      "actors": [
+        {
+          "character": "donkey",
+          "motion": "walk",
+          "x": 0.35,
+          "y": 0.8,
+          "scale": 0.65,
+          "flip": false
+        }
+      ],
+      "shot": "medium",
+      "angle": "eye_level",
+      "move": "static",
+      "lighting": [],
+      "duration": 3.0,
+      "transition": "smart",
+      "title": "حكاية الحمار",
+      "clip": ""
+    },
+    {
+      "id": "s2",
+      "narration": "وفجأة ظهر أرنب أبيض بيقفز فرحان.",
+      "background": "oasis_day",
+      "actors": [
+        {
+          "character": "rabbit",
+          "motion": "jump",
+          "x": 0.5,
+          "y": 0.82,
+          "scale": 0.55,
+          "flip": false
+        }
+      ],
+      "shot": "medium",
+      "angle": "eye_level",
+      "move": "static",
+      "lighting": [
+        "night"
+      ],
+      "duration": 2.5,
+      "transition": "smart",
+      "title": "",
+      "clip": ""
+    }
+  ]
+}

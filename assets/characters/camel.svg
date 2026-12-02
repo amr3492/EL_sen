@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+<defs>
+  <linearGradient id="cbody" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#c8a061"/>
+    <stop offset="0.6" stop-color="#b38a4e"/>
+    <stop offset="1" stop-color="#9a7440"/>
+  </linearGradient>
+  <linearGradient id="clegfar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#96703c"/>
+    <stop offset="1" stop-color="#7a5a2e"/>
+  </linearGradient>
+  <linearGradient id="clegnear" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ad8550"/>
+    <stop offset="1" stop-color="#8d6a3a"/>
+  </linearGradient>
+</defs>
+
+<!-- ذيل -->
+<path d="M82 168 q-14 22 -12 48 q1 16 -4 30" fill="none" stroke="#8d6a3a" stroke-width="6" stroke-linecap="round"/>
+<path d="M66 244 q-5 10 -1 18 q7 2 10 -6 q1 -9 -4 -14 Z" fill="#4a3620"/>
+
+<!-- أرجل بعيدة -->
+<g id="leg-bl" data-pivot="112,230">
+  <path d="M104 224 q-3 60 -1 118 l12 0 q4 -58 2 -120 Z" fill="url(#clegfar)"/>
+  <path d="M102 340 l17 0 q2 7 -2 11 l-13 0 q-4 -3 -2 -11 Z" fill="#3a2c18"/>
+</g>
+<g id="leg-br" data-pivot="140,234">
+  <path d="M132 228 q-3 56 -1 114 l12 0 q4 -56 2 -116 Z" fill="url(#clegfar)"/>
+  <path d="M130 340 l17 0 q2 7 -2 11 l-13 0 q-4 -3 -2 -11 Z" fill="#3a2c18"/>
+</g>
+
+<!-- جسم مع سنام -->
+<path d="M84 174 C 78 210 100 242 150 248 C 208 254 252 240 264 204 C 270 184 260 168 238 162 L 224 122 C 218 98 192 94 180 112 C 171 126 174 144 164 154 C 128 148 94 154 84 174 Z" fill="url(#cbody)"/>
+<!-- بطن فاتحة -->
+<path d="M104 230 C 140 248 210 248 246 218 C 236 240 180 250 140 246 C 120 244 108 238 104 230 Z" fill="#e0c89a" opacity="0.8"/>
+
+<!-- رقبة طويلة مقوّسة -->
+<path d="M228 172 C 232 128 244 92 268 68 C 281 56 298 60 302 76 C 296 110 286 146 278 176 C 262 192 238 190 228 172 Z" fill="url(#cbody)"/>
+
+<!-- أرجل قريبة -->
+<g id="leg-fl" data-pivot="238,232">
+  <path d="M228 224 q-6 56 -3 118 l16 0 q6 -58 3 -120 Z" fill="url(#clegnear)"/>
+  <path d="M228 340 l17 0 q2 7 -2 11 l-13 0 q-4 -3 -2 -11 Z" fill="#3a2c18"/>
+</g>
+<g id="leg-fr" data-pivot="266,228">
+  <path d="M256 220 q-6 58 -3 122 l16 0 q6 -60 3 -124 Z" fill="url(#clegnear)"/>
+  <path d="M256 340 l17 0 q2 7 -2 11 l-13 0 q-4 -3 -2 -11 Z" fill="#3a2c18"/>
+</g>
+
+<!-- رأس صغير -->
+<path d="M272 80 C 282 64 300 62 310 74 L 334 100 C 342 108 340 120 331 124 C 325 127 318 124 313 119 L 296 100 C 284 103 270 94 272 80 Z" fill="url(#cbody)"/>
+<!-- خطم -->
+<path d="M314 104 C 324 99 336 102 339 111 C 340 118 334 123 326 122 C 317 121 311 112 314 104 Z" fill="#e0c89a"/>
+<g id="face-camel">
+<ellipse cx="332" cy="111" rx="2.8" ry="3.6" fill="#3a2c18" transform="rotate(-18 332 111)"/>
+<path d="M318 118 q8 4 16 1" fill="none" stroke="#4a3620" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="295" cy="85" r="5.5" fill="#2f2314"/>
+<circle cx="297" cy="83.2" r="1.8" fill="#fff" opacity="0.9"/>
+<path d="M286 78 q8 -5 16 -2" fill="none" stroke="#4a3620" stroke-width="2.2" stroke-linecap="round" opacity="0.6"/>
+</g>
+<!-- أذنان صغيرتان -->
+<path d="M280 70 q-6 -14 -2 -22 q8 6 10 20 Z" fill="#96703c"/>
+<path d="M294 66 q0 -15 8 -21 q5 9 0 23 Z" fill="#96703c"/>
+</svg>

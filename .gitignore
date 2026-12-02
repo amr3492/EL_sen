@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+tmp_ui/
+assets/voices/*.onnx
+assets/voices/*.onnx.json
+.venv/
+*.part

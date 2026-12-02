@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+<defs>
+  <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a79c8b"/>
+    <stop offset="0.6" stop-color="#948a79"/>
+    <stop offset="1" stop-color="#837a6a"/>
+  </linearGradient>
+  <linearGradient id="legfar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7d7465"/>
+    <stop offset="1" stop-color="#655d50"/>
+  </linearGradient>
+  <linearGradient id="legnear" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#948a79"/>
+    <stop offset="1" stop-color="#776f60"/>
+  </linearGradient>
+</defs>
+
+<!-- ذيل -->
+<path d="M104 176 q-16 34 -14 66 q1 26 -6 48" fill="none" stroke="#837a6a" stroke-width="7" stroke-linecap="round"/>
+<path d="M84 288 q-7 14 -1 26 q9 3 13 -8 q1 -12 -6 -20 Z" fill="#3a342e"/>
+
+<!-- أرجل بعيدة (أغمق) -->
+<g id="leg-bl" data-pivot="123,218">
+  <path d="M116 200 q-3 74 -1 144 l13 0 q4 -72 2 -146 Z" fill="url(#legfar)"/>
+  <path d="M114 342 l17 0 q2 7 -2 11 l-13 0 q-4 -3 -2 -11 Z" fill="#3f3a33"/>
+</g>
+<g id="leg-br" data-pivot="151,222">
+  <path d="M144 204 q-3 70 -1 140 l13 0 q4 -68 2 -142 Z" fill="url(#legfar)"/>
+  <path d="M142 342 l17 0 q2 7 -2 11 l-13 0 q-4 -3 -2 -11 Z" fill="#3f3a33"/>
+</g>
+
+<!-- جسم -->
+<path d="M98 178 C 92 214 112 246 158 250 C 214 254 256 240 268 204 C 274 184 262 166 238 160 C 190 148 122 152 98 178 Z" fill="url(#body)"/>
+<!-- بطن فاتحة -->
+<path d="M118 232 C 150 250 220 250 254 220 C 246 240 190 252 150 248 C 132 246 122 240 118 232 Z" fill="#cfc7b8" opacity="0.8"/>
+<!-- خط الظهر الداكن -->
+<path d="M108 172 C 160 158 220 156 260 168" fill="none" stroke="#4a423a" stroke-width="4" opacity="0.55" stroke-linecap="round"/>
+
+<!-- رقبة -->
+<path d="M230 174 C 238 138 252 104 270 86 C 281 76 296 80 299 94 C 290 122 280 150 270 174 C 258 188 240 186 230 174 Z" fill="url(#body)"/>
+
+<!-- لبدة: شعر قصير واقف على قمة الرقبة -->
+<path d="M234 164 L228 150 L238 149 L231 138 L241 138 L236 127 L246 127 L243 115 L253 116 L252 104 L261 106 L262 94 L270 97 L272 86 L280 92 C 272 116 260 142 248 166 Z" fill="#3a342e"/>
+
+<!-- شريط الكتف (علامة الحمار الكلاسيكية) -->
+<path d="M244 160 C 242 184 242 210 246 234" fill="none" stroke="#4a423a" stroke-width="6" opacity="0.5" stroke-linecap="round"/>
+
+<!-- أرجل قريبة -->
+<g id="leg-fl" data-pivot="245,222">
+  <path d="M238 206 q-3 68 -1 138 l13 0 q4 -66 2 -140 Z" fill="url(#legnear)"/>
+  <path d="M236 342 l17 0 q2 7 -2 11 l-13 0 q-4 -3 -2 -11 Z" fill="#3f3a33"/>
+</g>
+<g id="leg-fr" data-pivot="272,208">
+  <path d="M266 200 q-3 74 -1 144 l13 0 q4 -72 2 -146 Z" fill="url(#legnear)"/>
+  <path d="M264 342 l17 0 q2 7 -2 11 l-13 0 q-4 -3 -2 -11 Z" fill="#3f3a33"/>
+</g>
+
+<!-- أذن خلفية -->
+<path d="M272 88 C 258 62 250 34 253 10 C 266 22 277 54 281 86 Z" fill="url(#legfar)"/>
+<path d="M268 76 C 260 58 256 38 258 22" fill="none" stroke="#cfc7b8" stroke-width="3" opacity="0.6"/>
+
+<!-- رأس -->
+<path d="M270 92 C 283 76 300 78 309 90 L 341 126 C 350 135 348 148 338 152 C 331 155 323 152 318 146 L 297 121 C 284 124 268 108 270 92 Z" fill="url(#body)"/>
+<!-- خطم فاتح -->
+<path d="M316 130 C 328 124 342 128 346 138 C 348 147 340 153 331 152 C 321 151 314 140 316 130 Z" fill="#cfc7b8"/>
+<g id="face-donkey">
+<ellipse cx="338" cy="139" rx="3.4" ry="4.4" fill="#3f3a33" transform="rotate(-20 338 139)"/>
+<path d="M320 148 q10 5 20 1" fill="none" stroke="#4a423a" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+<circle cx="295" cy="99" r="6.5" fill="#2f2a24"/>
+<circle cx="297.3" cy="96.8" r="2.1" fill="#fff" opacity="0.9"/>
+<path d="M285 91 q9 -6 18 -3" fill="none" stroke="#4a423a" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+</g>
+
+<!-- أذن أمامية طويلة -->
+<path d="M288 86 C 287 52 295 20 308 4 C 317 24 309 62 299 88 Z" fill="url(#body)"/>
+<path d="M294 74 C 294 52 299 30 306 16" fill="none" stroke="#cfc7b8" stroke-width="3.5" opacity="0.7"/>
+</svg>
